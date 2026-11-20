@@ -1,3 +1,9 @@
+libnginx-mod-rtmp (1:1.2.2+dfsg-7+ubuntu24.04.1+deb.meiners.net+1.30.7) noble; urgency=medium
+
+  * New upstream version 1.30.7
+
+ -- David Meiners <david@meiners.net>  Fri, 20 Nov 2026 03:10:27 +0000
+
 libnginx-mod-rtmp (1:1.2.2+dfsg-7+ubuntu24.04.1+deb.meiners.net+1.30.6) noble; urgency=medium
 
   * New upstream version 1.30.6
